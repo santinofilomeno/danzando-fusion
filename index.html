@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danzando Fusión | Productos Personalizados Premium</title>
+  <meta name="description" content="Especialistas en sublimación, corte láser e impresión profesional. Transformamos tus ideas en productos personalizados únicos para regalos, decoración y empresas." />
+  <meta property="og:title" content="Danzando Fusión | Productos Personalizados" />
+  <meta property="og:description" content="Transformamos ideas en productos únicos mediante sublimación, corte láser e impresión profesional." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&family=Dancing+Script:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== PARTICLES CANVAS ===== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#inicio" class="nav-logo" id="nav-logo-link">
+        <img src="logo.png" alt="Danzando Fusión Logo" class="logo-img" />
+        <span class="logo-text">Danzando <span class="logo-accent">Fusión</span></span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+        <li><a href="#servicios" class="nav-link">Servicios</a></li>
+        <li><a href="#galeria" class="nav-link">Galería</a></li>
+        <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+        <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+        <li><a href="#contacto" class="nav-cta" id="nav-cta-btn">Cotizar Ahora</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg">
+      <img src="images/hero_main.png" alt="Danzando Fusión Workshop" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge" id="hero-badge">
+        <span class="badge-dot"></span>
+        Sublimación · Corte Láser · Impresión
+      </div>
+      <h1 class="hero-title" id="hero-title">
+        Creamos Productos Únicos
+        <span class="hero-title-accent">Que Dejan Huella</span>
+      </h1>
+      <p class="hero-subtitle" id="hero-subtitle">
+        Especialistas en sublimación, corte láser e impresión profesional.<br />
+        Transformamos tus ideas en productos personalizados para regalos, decoración y empresas.
+      </p>
+      <div class="hero-actions" id="hero-actions">
+        <a href="#contacto" class="btn btn-primary" id="hero-cta-main">
+          <span>Solicitar Cotización</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#galeria" class="btn btn-secondary" id="hero-cta-secondary">
+          <span>Ver Catálogo</span>
+        </a>
+      </div>
+      <div class="hero-stats" id="hero-stats">
+        <div class="hero-stat">
+          <span class="stat-num" data-target="1000">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Productos</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="300">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Clientes</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="5">0</span>
+          <span class="stat-plus">+</span>
+          <span class="stat-label">Años</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="stat-num" data-target="100">0</span>
+          <span class="stat-percent">%</span>
+          <span class="stat-label">Personalizado</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll" id="hero-scroll">
+      <span>Descubrí más</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services" id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lo que hacemos</span>
+        <h2 class="section-title">Nuestros <span class="gradient-text">Servicios</span></h2>
+        <p class="section-subtitle">Cada producto es una obra de arte creada con precisión y pasión</p>
+      </div>
+      <div class="services-grid" id="services-grid">
+
+        <article class="service-card" id="service-sublimacion">
+          <div class="service-img-wrap">
+            <img src="images/service_sublimacion.png" alt="Sublimación Personalizada" class="service-img" loading="lazy" />
+            <div class="service-img-overlay"></div>
+            <div class="service-icon-badge">🎨</div>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Sublimación Personalizada</h3>
+            <p class="service-desc">Tazas, remeras, botellas y regalos únicos con colores vibrantes que no se borran. Calidad premium garantizada.</p>
+            <a href="#contacto" class="service-link" id="link-sublimacion">Solicitar &rarr;</a>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" id="service-laser">
+          <div class="service-img-wrap">
+            <img src="images/service_laser.png" alt="Corte Láser MDF" class="service-img" loading="lazy" />
+            <div class="service-img-overlay"></div>
+            <div class="service-icon-badge">🔥</div>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Corte Láser MDF</h3>
+            <p class="service-desc">Carteles, nombres, decoración y souvenirs con precisión milimétrica. Diseños únicos grabados con tecnología láser.</p>
+            <a href="#contacto" class="service-link" id="link-laser">Solicitar &rarr;</a>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" id="service-carteles">
+          <div class="service-img-wrap">
+            <img src="images/service_carteles.png" alt="Carteles Personalizados" class="service-img" loading="lazy" />
+            <div class="service-img-overlay"></div>
+            <div class="service-icon-badge">✨</div>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Carteles Personalizados</h3>
+            <p class="service-desc">Carteles únicos para cuartos infantiles, negocios y eventos. Diseños elegantes con detalles grabados a láser.</p>
+            <a href="#contacto" class="service-link" id="link-carteles">Solicitar &rarr;</a>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" id="service-impresiones">
+          <div class="service-img-wrap">
+            <img src="images/service_impresiones.png" alt="Impresiones Profesionales" class="service-img" loading="lazy" />
+            <div class="service-img-overlay"></div>
+            <div class="service-icon-badge">🖨️</div>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Impresiones Profesionales</h3>
+            <p class="service-desc">Material gráfico de alta calidad: banners, volantes, afiches y más. Colores precisos y acabados premium.</p>
+            <a href="#contacto" class="service-link" id="link-impresiones">Solicitar &rarr;</a>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card" id="service-regalos">
+          <div class="service-img-wrap">
+            <img src="images/service_regalos.png" alt="Regalos Personalizados" class="service-img" loading="lazy" />
+            <div class="service-img-overlay"></div>
+            <div class="service-icon-badge">🎁</div>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Regalos Personalizados</h3>
+            <p class="service-desc">Detalles únicos para toda ocasión: cumpleaños, bodas, graduaciones. Llaveros, placas y productos decorativos.</p>
+            <a href="#contacto" class="service-link" id="link-regalos">Solicitar &rarr;</a>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+        <article class="service-card service-card--wide" id="service-merchandising">
+          <div class="service-img-wrap">
+            <img src="images/service_merchandising.png" alt="Merchandising Empresarial" class="service-img" loading="lazy" />
+            <div class="service-img-overlay"></div>
+            <div class="service-icon-badge">🏢</div>
+          </div>
+          <div class="service-body">
+            <h3 class="service-title">Merchandising Empresarial</h3>
+            <p class="service-desc">Productos corporativos personalizados que fortalecen tu marca. Kits de bienvenida, regalos empresariales y más.</p>
+            <a href="#contacto" class="service-link" id="link-merchandising">Solicitar &rarr;</a>
+          </div>
+          <div class="service-glow"></div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== METRICS STRIP ===== -->
+  <section class="metrics" id="nosotros">
+    <div class="metrics-inner">
+      <div class="metric-item" id="metric-1">
+        <div class="metric-icon">🚀</div>
+        <div class="metric-num" data-target="1000">0</div>
+        <div class="metric-plus">+</div>
+        <div class="metric-label">Productos Entregados</div>
+      </div>
+      <div class="metric-item" id="metric-2">
+        <div class="metric-icon">💜</div>
+        <div class="metric-num" data-target="300">0</div>
+        <div class="metric-plus">+</div>
+        <div class="metric-label">Clientes Satisfechos</div>
+      </div>
+      <div class="metric-item" id="metric-3">
+        <div class="metric-icon">⭐</div>
+        <div class="metric-num" data-target="5">0</div>
+        <div class="metric-plus">+</div>
+        <div class="metric-label">Años de Experiencia</div>
+      </div>
+      <div class="metric-item" id="metric-4">
+        <div class="metric-icon">🎯</div>
+        <div class="metric-num" data-target="100">0</div>
+        <div class="metric-percent">%</div>
+        <div class="metric-label">Personalizado</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY / SHOWCASE ===== -->
+  <section class="gallery" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nuestro trabajo</span>
+        <h2 class="section-title">Galería de <span class="gradient-text">Productos</span></h2>
+        <p class="section-subtitle">Cada pieza cuenta una historia única</p>
+      </div>
+      <div class="gallery-filters" id="gallery-filters">
+        <button class="filter-btn active" data-filter="all" id="filter-all">Todos</button>
+        <button class="filter-btn" data-filter="mdf" id="filter-mdf">MDF & Láser</button>
+        <button class="filter-btn" data-filter="sublimacion" id="filter-sublimacion">Sublimación</button>
+        <button class="filter-btn" data-filter="regalos" id="filter-regalos">Regalos</button>
+        <button class="filter-btn" data-filter="empresa" id="filter-empresa">Empresarial</button>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+
+        <div class="gallery-item" data-category="mdf" id="gitem-1">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #2d1b69 0%, #7c3aed 100%)">
+              <div class="gallery-icon">🪵</div>
+              <div class="gallery-label">Carteles Infantiles MDF</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="mdf" id="gitem-2">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #4a1942 0%, #c026d3 100%)">
+              <div class="gallery-icon">✍️</div>
+              <div class="gallery-label">Nombres Personalizados</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--tall" data-category="sublimacion" id="gitem-3">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #7c2d8e 0%, #ec4899 100%)">
+              <div class="gallery-icon">☕</div>
+              <div class="gallery-label">Tazas Sublimadas</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="sublimacion" id="gitem-4">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #92400e 0%, #f59e0b 50%, #ec4899 100%)">
+              <div class="gallery-icon">👕</div>
+              <div class="gallery-label">Remeras Personalizadas</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="regalos" id="gitem-5">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #1e1b4b 0%, #7c3aed 60%, #ec4899 100%)">
+              <div class="gallery-icon">🔑</div>
+              <div class="gallery-label">Llaveros Grabados</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item gallery-item--wide" data-category="empresa" id="gitem-6">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #1a1a2e 0%, #4c1d95 50%, #7c3aed 100%)">
+              <div class="gallery-icon">🏢</div>
+              <div class="gallery-label">Merchandising Corporativo</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="regalos" id="gitem-7">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #831843 0%, #f43f5e 50%, #fbbf24 100%)">
+              <div class="gallery-icon">🎂</div>
+              <div class="gallery-label">Decoración Cumpleaños</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-item" data-category="empresa" id="gitem-8">
+          <div class="gallery-card">
+            <div class="gallery-card-inner" style="background: linear-gradient(135deg, #14532d 0%, #7c3aed 100%)">
+              <div class="gallery-icon">🎯</div>
+              <div class="gallery-label">Productos Emprendedores</div>
+            </div>
+            <div class="gallery-overlay">
+              <span>Ver más</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROCESS ===== -->
+  <section class="process" id="proceso">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">¿Cómo trabajamos?</span>
+        <h2 class="section-title">Proceso <span class="gradient-text">Simple</span></h2>
+      </div>
+      <div class="process-steps" id="process-steps">
+        <div class="process-step" id="step-1">
+          <div class="step-num">01</div>
+          <div class="step-icon">💬</div>
+          <h3 class="step-title">Consultá</h3>
+          <p class="step-desc">Contanos tu idea o pedido. Respondemos rápido y con atención personalizada.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" id="step-2">
+          <div class="step-num">02</div>
+          <div class="step-icon">🎨</div>
+          <h3 class="step-title">Diseñamos</h3>
+          <p class="step-desc">Creamos el diseño perfecto para tu producto. Te mostramos una previa antes de producir.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" id="step-3">
+          <div class="step-num">03</div>
+          <div class="step-icon">⚙️</div>
+          <h3 class="step-title">Producimos</h3>
+          <p class="step-desc">Fabricamos tu producto con la mejor tecnología y materiales de primera calidad.</p>
+        </div>
+        <div class="process-arrow">→</div>
+        <div class="process-step" id="step-4">
+          <div class="step-num">04</div>
+          <div class="step-icon">📦</div>
+          <h3 class="step-title">Entregamos</h3>
+          <p class="step-desc">Recibís tu producto terminado. Envíos a todo el país o retiro en local.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section class="testimonials" id="testimonios">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Lo que dicen</span>
+        <h2 class="section-title">Clientes <span class="gradient-text">Felices</span></h2>
+      </div>
+      <div class="testimonials-grid" id="testimonials-grid">
+
+        <div class="testimonial-card" id="test-1">
+          <div class="test-stars">⭐⭐⭐⭐⭐</div>
+          <blockquote class="test-quote">
+            "Los carteles para el cumpleaños quedaron increíbles. Superaron todas mis expectativas. ¡Los recomiendo sin dudarlo!"
+          </blockquote>
+          <div class="test-author">
+            <div class="test-avatar" id="avatar-1">MF</div>
+            <div class="test-info">
+              <strong>María Fernández</strong>
+              <span>Cliente particular</span>
+            </div>
+          </div>
+          <div class="test-glow"></div>
+        </div>
+
+        <div class="testimonial-card testimonial-card--featured" id="test-2">
+          <div class="test-stars">⭐⭐⭐⭐⭐</div>
+          <blockquote class="test-quote">
+            "Excelente calidad en sublimación y entrega rápida. Los productos quedaron perfectos para el evento. ¡Un servicio impecable!"
+          </blockquote>
+          <div class="test-author">
+            <div class="test-avatar" id="avatar-2">CR</div>
+            <div class="test-info">
+              <strong>Carlos Rodríguez</strong>
+              <span>Empresa local</span>
+            </div>
+          </div>
+          <div class="test-glow"></div>
+        </div>
+
+        <div class="testimonial-card" id="test-3">
+          <div class="test-stars">⭐⭐⭐⭐⭐</div>
+          <blockquote class="test-quote">
+            "Nuestro merchandising empresarial superó las expectativas. Calidad premium y atención personalizada de principio a fin."
+          </blockquote>
+          <div class="test-author">
+            <div class="test-avatar" id="avatar-3">AP</div>
+            <div class="test-info">
+              <strong>Ana Pereira</strong>
+              <span>Gerente Comercial</span>
+            </div>
+          </div>
+          <div class="test-glow"></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA FINAL ===== -->
+  <section class="cta-section" id="contacto">
+    <div class="cta-bg"></div>
+    <div class="cta-content">
+      <div class="cta-badge">✨ ¿Listo para crear algo único?</div>
+      <h2 class="cta-title">¿Listo para convertir<br /><span class="gradient-text">tu idea en realidad?</span></h2>
+      <p class="cta-subtitle">Solicita tu presupuesto y recibe atención personalizada.<br/>Respondemos en menos de 24 horas.</p>
+      <div class="cta-actions">
+        <a href="https://wa.me/5491100000000?text=Hola!%20Quisiera%20solicitar%20un%20presupuesto." 
+           class="btn btn-primary btn-large" id="cta-whatsapp" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="whatsapp-icon">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+          </svg>
+          <span>Contactar por WhatsApp</span>
+        </a>
+        <a href="mailto:danzandofusion@email.com" class="btn btn-outline btn-large" id="cta-email">
+          <span>Enviar un Email</span>
+        </a>
+      </div>
+      <div class="cta-features">
+        <div class="cta-feature">✅ Respuesta en 24hs</div>
+        <div class="cta-feature">✅ Presupuesto sin cargo</div>
+        <div class="cta-feature">✅ Envíos a todo el país</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer" id="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="logo.png" alt="Danzando Fusión" class="footer-logo" />
+        <p class="footer-tagline">"Transformamos ideas en productos únicos"</p>
+        <div class="footer-socials">
+          <a href="#" class="social-link" id="social-instagram" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="#" class="social-link" id="social-facebook" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a href="https://wa.me/59895852692" class="social-link" id="social-whatsapp" aria-label="WhatsApp" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links-group">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="#servicios">Sublimación</a></li>
+          <li><a href="#servicios">Corte Láser MDF</a></li>
+          <li><a href="#servicios">Impresiones</a></li>
+          <li><a href="#servicios">Regalos Personalizados</a></li>
+          <li><a href="#servicios">Merchandising</a></li>
+          <li><a href="#servicios">Decoración y Eventos</a></li>
+        </ul>
+      </div>
+      <div class="footer-links-group">
+        <h4>Empresa</h4>
+        <ul>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contacto</h4>
+        <p>📍 Montevideo, Uruguay</p>
+        <p>📱 <a href="https://wa.me/59895852692">WhatsApp</a></p>
+        <p>📧 <a href="mailto:danzandofusion@email.com">danzandofusion@email.com</a></p>
+        <p>🕐 Lun–Vie: 9:00 – 18:00</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Danzando Fusión · Todos los derechos reservados · Hecho con 💜 en Argentina</p>
+    </div>
+  </footer>
+
+  <!-- Floating WhatsApp Button -->
+  <a href="https://wa.me/59895852692?text=Hola!%20Quisiera%20solicitar%20un%20presupuesto."
+     class="whatsapp-float" id="whatsapp-float" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="white">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+    <span class="whatsapp-tooltip">¡Cotizá ahora!</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
